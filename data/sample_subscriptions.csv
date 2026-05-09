@@ -1,0 +1,4 @@
+tool_name,vendor_name,current_plan,monthly_cost,total_users,active_users,usage_level,renewal_date,contract_type,business_priority
+Notion,Notion Labs,Business,300,10,4,Low,2026-06-01,Annual,Medium
+Slack,Slack Technologies,Pro,500,25,18,Medium,2026-05-20,Monthly,High
+Canva,Canva Inc,Enterprise,200,15,5,Low,2026-05-15,Annual,Low
