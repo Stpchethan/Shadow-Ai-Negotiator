@@ -67,6 +67,3 @@ AI detects:
 - overspending
 - negotiation opportunities
 
-## Resume Description
-
-Built Shadow Negotiator AI, a GenAI-powered SaaS procurement assistant that analyzes subscription inefficiencies, estimates cost savings, generates optimization strategies, and automates vendor negotiation workflows using LangChain, Streamlit, and OpenAI.
