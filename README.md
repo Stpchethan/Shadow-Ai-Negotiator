@@ -1,52 +1,72 @@
-# Shadow AI Negotiator
+# Shadow Negotiator AI
 
-An autonomous AI-powered subscription negotiation assistant that analyzes, optimizes, and negotiates subscription renewal terms.
+AI-powered SaaS cost optimization and procurement assistant for startups.
 
 ## Features
 
-- **Subscription Analysis**: Analyzes subscription data and usage patterns
-- **Price Optimization**: Identifies cost-saving opportunities
-- **Negotiation**: Automated negotiation with service providers
-- **Alerts**: Monitors renewal dates and sends alerts
-- **Reporting**: Generates savings reports and recommendations
+- SaaS subscription analysis
+- Risk detection
+- Renewal alerts
+- Cost optimization
+- Vendor negotiation emails
+- Savings estimation
+- AI-powered recommendations
 
-## Installation
+## Tech Stack
 
-1. Clone the repository
-2. Create a virtual environment:
-   ```bash
-   python -m venv venv
-   ```
-3. Activate the virtual environment:
-   - Windows: `venv\Scripts\activate`
-   - Unix/MacOS: `source venv/bin/activate`
+- Python
+- Streamlit
+- LangChain
+- OpenAI
+- Tavily
+- Pandas
 
-4. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Setup
 
-5. Configure environment variables:
-   ```bash
-   cp .env.example .env
-   # Edit .env with your API keys
-   ```
-
-## Usage
+### Create Virtual Environment
 
 ```bash
-python app.py
+python -m venv venv
 ```
 
-## Project Structure
+### Activate Virtual Environment
 
-- `agents/`: AI agents for different negotiation tasks
-- `prompts/`: System and negotiation prompts
-- `tools/`: External tools (Tavily search, pricing scraper)
-- `utils/`: Utility functions
-- `data/`: Sample subscription data
-- `assets/`: Project assets
+Windows:
 
-## License
+```bash
+venv\Scripts\Activate.ps1
+```
 
-MIT
+Mac/Linux:
+
+```bash
+source venv/bin/activate
+```
+
+### Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run App
+
+```bash
+streamlit run app.py
+```
+
+## Demo Example
+
+- Tool: Notion
+- Cost: $300
+- Users: 10
+- Active Users: 4
+
+AI detects:
+- inactive seats
+- overspending
+- negotiation opportunities
+
+## Resume Description
+
+Built Shadow Negotiator AI, a GenAI-powered SaaS procurement assistant that analyzes subscription inefficiencies, estimates cost savings, generates optimization strategies, and automates vendor negotiation workflows using LangChain, Streamlit, and OpenAI.
