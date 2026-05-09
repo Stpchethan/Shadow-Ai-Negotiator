@@ -1,6 +1,10 @@
 # Shadow Negotiator AI
 
-AI-powered SaaS cost optimization and procurement assistant for startups.
+Real world Problem : Many companies and start-ups spend thousands of dollars on unused SaaS subscriptions, inactive employee licenses, and expensive software renewals because they lack proper visibility into software usage and cost management. Businesses also struggle to manually track renewal dates and negotiate better pricing with vendors, leading to unnecessary operational expenses and financial loss
+
+Solution : Shadow AI Negotiator analyzes SaaS subscriptions, detects unused users and renewal risks, and recommends cost-saving actions.
+It generates AI negotiation strategies, alert emails, and vendor insights to help companies reduce software spending.
+AI-powered SaaS cost optimization and procurement assistant for startups and provides the direct link resources for discounts.
 
 ## Features
 
