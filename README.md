@@ -65,5 +65,6 @@ streamlit run app.py
 AI detects:
 - inactive seats
 - overspending
+- Discounts finder 
 - negotiation opportunities
 
